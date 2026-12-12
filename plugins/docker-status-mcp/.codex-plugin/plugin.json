@@ -1,0 +1,11 @@
+{
+  "name": "docker-status-mcp",
+  "version": "0.1.0",
+  "description": "Docker monitoring MCP server in C#",
+  "interface": {
+    "displayName": "DockerStatusMcp",
+    "shortDescription": "Docker monitoring",
+    "longDescription": "Connect to the existing C# Docker monitoring MCP server."
+  },
+  "mcpServers": "./.mcp.json"
+}

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "docker-status": {
+      "url": "https://output-alabaster-direction.ngrok-free.dev"
+    }
+  }
+}

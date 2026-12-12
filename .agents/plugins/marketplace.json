@@ -1,0 +1,12 @@
+{
+  "name": "testmcp",
+  "plugins": [
+    {
+      "name": "docker-status-mcp",
+      "source": {
+        "source": "local",
+        "path": "./plugins/docker-status-mcp"
+      }
+    }
+  ]
+}
