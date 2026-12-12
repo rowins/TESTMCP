@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "docker-status-mcp",
+  "version": "0.1.0",
+  "description": "Docker monitoring MCP server in C#",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "DockerStatusMcp",
+        "shortDescription": "Docker monitoring",
+        "longDescription": "Connect to the existing C# Docker monitoring MCP server."
+      }
+    }
+  }
+}
